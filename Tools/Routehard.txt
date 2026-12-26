@@ -1,0 +1,133 @@
+RUN difficulty 2
+RUN start 1
+RUN tick 1 22:00 dt=0,020 pos=(-5.00, 0.12, 2.00) action= goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 1 22:00 dt=0,125 pos=(-5.00, 0.12, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 1 23:02 dt=0,125 pos=(-5.00, 0.12, 2.00) action=register goal=True rule=-1 monster=-1 sales=2 queue=3
+RUN tick 1 00:06 dt=0,125 pos=(-5.00, 0.12, 2.00) action=register goal=True rule=-1 monster=-1 sales=4 queue=2
+RUN tick 1 02:09 dt=0,125 pos=(-5.00, 0.12, 2.00) action=register goal=True rule=-1 monster=-1 sales=9 queue=3
+RUN tick 1 03:11 dt=0,125 pos=(-5.00, 0.12, 2.00) action=register goal=True rule=-1 monster=-1 sales=13 queue=2
+RUN tick 1 04:13 dt=0,125 pos=(-5.00, 0.12, 2.00) action=register goal=True rule=-1 monster=-1 sales=16 queue=2
+RUN tick 1 05:16 dt=0,125 pos=(-5.00, 0.12, 2.00) action=register goal=True rule=-1 monster=-1 sales=19 queue=2
+RUN night=1 goal=True seconds=24,5 sales=21 revenue=224 order=0 incidents=0 hunts=3 violations=0 peak=15,1 elapsed=1440,1 last=register at=(-5.00, 0.12, 2.00)
+RUN start 2
+RUN tick 2 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 2 23:02 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=2 queue=2
+RUN tick 2 00:05 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=4 queue=2
+RUN tick 2 01:08 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=7 queue=3
+RUN tick 2 02:12 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=9 queue=2
+RUN tick 2 03:11 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=13 queue=1
+RUN tick 2 04:16 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=15 queue=4
+RUN tick 2 05:19 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=17 queue=2
+RUN night=2 goal=True seconds=31,6 sales=20 revenue=243 order=0 incidents=6 hunts=3 violations=0 peak=5,1 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 3
+RUN tick 3 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 3 23:03 dt=0,125 pos=(-5.17, 0.08, 2.06) action=register goal=True rule=-1 monster=-1 sales=2 queue=1
+RUN tick 3 00:05 dt=0,125 pos=(-5.17, 0.08, 2.06) action=register goal=True rule=-1 monster=-1 sales=5 queue=1
+RUN tick 3 01:09 dt=0,125 pos=(-5.17, 0.08, 2.06) action=register goal=True rule=-1 monster=-1 sales=8 queue=2
+RUN tick 3 03:15 dt=0,125 pos=(-5.17, 0.08, 2.06) action=register goal=True rule=-1 monster=-1 sales=13 queue=1
+RUN tick 3 05:21 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=19 queue=3
+RUN night=3 goal=True seconds=28,6 sales=20 revenue=187 order=0 incidents=5 hunts=3 violations=0 peak=16,1 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 4
+RUN tick 4 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 4 23:02 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=2 queue=3
+RUN tick 4 00:04 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=True rule=-1 monster=-1 sales=4 queue=3
+RUN tick 4 01:04 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=True rule=-1 monster=-1 sales=8 queue=5
+RUN tick 4 02:05 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=True rule=-1 monster=-1 sales=12 queue=3
+RUN tick 4 05:12 dt=0,125 pos=(-5.40, 0.08, 2.05) action=register goal=True rule=-1 monster=-1 sales=20 queue=3
+RUN night=4 goal=True seconds=56,5 sales=22 revenue=315 order=0 incidents=6 hunts=3 violations=0 peak=17,8 elapsed=1440,0 last=register at=(-5.40, 0.08, 2.05)
+RUN start 5
+RUN tick 5 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 5 23:05 dt=0,125 pos=(-5.17, 0.08, 2.06) action=register goal=True rule=-1 monster=-1 sales=1 queue=2
+RUN tick 5 00:06 dt=0,125 pos=(-5.17, 0.08, 2.06) action=register goal=True rule=-1 monster=-1 sales=4 queue=4
+RUN tick 5 01:04 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=8 queue=2
+RUN tick 5 02:08 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=10 queue=3
+RUN tick 5 03:12 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=12 queue=2
+RUN tick 5 04:15 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=14 queue=4
+RUN tick 5 05:16 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=18 queue=3
+RUN night=5 goal=True seconds=29,6 sales=19 revenue=200 order=0 incidents=5 hunts=3 violations=0 peak=10,5 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 6
+RUN tick 6 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 6 23:06 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=0 queue=2
+RUN tick 6 00:09 dt=0,125 pos=(1.67, 0.08, 6.23) action=radio goal=True rule=10 monster=-1 sales=2 queue=5
+RUN tick 6 01:12 dt=0,125 pos=(-4.77, 0.08, 2.09) action=watch goal=True rule=-1 monster=1 sales=4 queue=1
+RUN tick 6 02:17 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=5 queue=3
+RUN tick 6 03:20 dt=0,125 pos=(-5.97, 0.08, 2.17) action=hide goal=True rule=-1 monster=-1 sales=8 queue=2
+RUN tick 6 05:24 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=15 queue=2
+RUN night=6 goal=True seconds=31,6 sales=15 revenue=127 order=0 incidents=6 hunts=4 violations=0 peak=22,8 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 7
+RUN tick 7 22:00 dt=0,125 pos=(-4.63, 0.08, 2.14) action=staff goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 7 23:04 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=2 queue=2
+RUN tick 7 00:07 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=4 queue=3
+RUN tick 7 01:08 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=7 queue=2
+RUN tick 7 02:13 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=8 queue=2
+RUN tick 7 03:17 dt=0,125 pos=(-5.97, 0.08, 2.17) action=hide goal=True rule=-1 monster=-1 sales=9 queue=3
+RUN tick 7 04:22 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=11 queue=5
+RUN tick 7 05:24 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=14 queue=2
+RUN night=7 goal=True seconds=7,3 sales=15 revenue=179 order=0 incidents=6 hunts=4 violations=0 peak=22,0 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 8
+RUN tick 8 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 8 23:05 dt=0,125 pos=(-5.17, 0.08, 2.06) action=watch goal=True rule=-1 monster=0 sales=1 queue=2
+RUN tick 8 00:08 dt=0,125 pos=(1.38, 0.08, 6.15) action=radio goal=True rule=10 monster=-1 sales=4 queue=2
+RUN tick 8 02:09 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=9 queue=3
+RUN tick 8 03:10 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=12 queue=3
+RUN tick 8 04:17 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=12 queue=5
+RUN tick 8 05:20 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=14 queue=3
+RUN night=8 goal=True seconds=28,5 sales=16 revenue=198 order=0 incidents=6 hunts=4 violations=0 peak=23,6 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 9
+RUN tick 9 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 9 23:04 dt=0,125 pos=(-5.17, 0.08, 2.06) action=register goal=True rule=-1 monster=-1 sales=2 queue=3
+RUN tick 9 00:06 dt=0,125 pos=(-5.17, 0.08, 2.06) action=watch goal=True rule=-1 monster=0 sales=4 queue=2
+RUN tick 9 01:11 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=5 queue=2
+RUN tick 9 03:16 dt=0,125 pos=(-5.17, 0.08, 2.11) action=hide goal=True rule=-1 monster=-1 sales=10 queue=2
+RUN tick 9 04:19 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=12 queue=4
+RUN night=9 goal=True seconds=39,0 sales=16 revenue=211 order=25 incidents=7 hunts=4 violations=0 peak=25,3 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 10
+RUN tick 10 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 10 23:03 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=True rule=-1 monster=-1 sales=2 queue=3
+RUN tick 10 00:08 dt=0,125 pos=(-4.25, 0.08, 2.29) action=radio goal=True rule=10 monster=-1 sales=3 queue=2
+RUN tick 10 01:12 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=4 queue=3
+RUN tick 10 02:13 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=8 queue=3
+RUN tick 10 03:19 dt=0,125 pos=(-5.97, 0.08, 2.17) action=hide goal=True rule=-1 monster=-1 sales=9 queue=3
+RUN tick 10 04:19 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=13 queue=6
+RUN tick 10 05:23 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=15 queue=2
+RUN night=10 goal=True seconds=43,1 sales=15 revenue=176 order=38 incidents=8 hunts=6 violations=0 peak=47,1 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 11
+RUN tick 11 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 11 23:03 dt=0,125 pos=(-4.61, 0.08, 1.92) action=register goal=True rule=-1 monster=-1 sales=2 queue=1
+RUN tick 11 00:06 dt=0,125 pos=(-4.61, 0.08, 1.92) action=register goal=True rule=-1 monster=-1 sales=4 queue=2
+RUN tick 11 01:10 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=6 queue=3
+RUN tick 11 02:13 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=9 queue=3
+RUN tick 11 03:13 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=13 queue=2
+RUN tick 11 05:19 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=18 queue=1
+RUN night=11 goal=True seconds=23,6 sales=18 revenue=186 order=35 incidents=8 hunts=5 violations=0 peak=29,3 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 12
+RUN tick 12 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 12 23:06 dt=0,125 pos=(-4.72, 0.08, 2.00) action=register goal=True rule=-1 monster=-1 sales=0 queue=4
+RUN tick 12 00:12 dt=0,125 pos=(4.49, 0.08, 14.53) action=radio goal=True rule=10 monster=-1 sales=1 queue=2
+RUN tick 12 01:13 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=5 queue=3
+RUN tick 12 02:17 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=7 queue=4
+RUN tick 12 03:15 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=11 queue=1
+RUN tick 12 04:20 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=12 queue=3
+RUN tick 12 05:22 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=14 queue=3
+RUN night=12 goal=True seconds=34,6 sales=15 revenue=181 order=32 incidents=9 hunts=4 violations=0 peak=29,5 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 13
+RUN tick 13 22:00 dt=0,125 pos=(-5.38, 0.08, 2.13) action=cellar goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 13 23:05 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=1 queue=2
+RUN tick 13 00:08 dt=0,125 pos=(2.22, 0.08, 11.41) action=radio goal=True rule=10 monster=-1 sales=4 queue=2
+RUN tick 13 01:13 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=5 queue=2
+RUN tick 13 02:17 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=7 queue=4
+RUN tick 13 03:18 dt=0,125 pos=(-5.97, 0.08, 2.17) action=hide goal=True rule=-1 monster=-1 sales=11 queue=3
+RUN tick 13 04:20 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=14 queue=4
+RUN tick 13 05:23 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=16 queue=3
+RUN night=13 goal=True seconds=27,1 sales=18 revenue=181 order=35 incidents=9 hunts=6 violations=0 peak=33,1 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN start 14
+RUN tick 14 22:00 dt=0,125 pos=(-5.00, 0.10, 2.00) action=register goal=False rule=-1 monster=-1 sales=0 queue=0
+RUN tick 14 23:06 dt=0,125 pos=(13.83, 0.08, -16.90) action=bus goal=False rule=-1 monster=-1 sales=0 queue=3
+RUN tick 14 00:06 dt=0,125 pos=(3.08, 0.08, 13.13) action=radio goal=True rule=10 monster=-1 sales=4 queue=2
+RUN tick 14 01:09 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=7 queue=2
+RUN tick 14 02:14 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=8 queue=4
+RUN tick 14 03:16 dt=0,125 pos=(-4.77, 0.08, 2.09) action=register goal=True rule=-1 monster=-1 sales=11 queue=2
+RUN tick 14 04:19 dt=0,125 pos=(-5.18, 0.08, 2.03) action=register goal=True rule=-1 monster=-1 sales=13 queue=4
+RUN tick 14 05:21 dt=0,125 pos=(-5.18, 0.08, 2.03) action=watch goal=True rule=-1 monster=1 sales=15 queue=3
+RUN night=14 goal=True seconds=60,6 sales=16 revenue=177 order=0 incidents=10 hunts=6 violations=0 peak=32,1 elapsed=1440,0 last=register at=(-5.18, 0.08, 2.03)
+RUN FINISHED missed=0 ending=2 total=246

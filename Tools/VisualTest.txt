@@ -1,0 +1,554 @@
+CHECK PASS art packs loaded
+CHECK PASS reflection target
+CHECK PASS PBR lights trees
+CHECK PASS inward grip 0
+CHECK PASS palm orientation 0
+CHECK PASS inward grip 1
+CHECK PASS palm orientation 1
+CHECK PASS 113 labels
+PLATE Hands
+CHECK PASS flashlight held
+PLATE Flashlight
+PLATE MarketRain
+PLATE Threshold
+PLATE Hall
+PLATE Brands
+PLATE Cold
+PLATE Register
+PLATE Coffee
+PLATE Crew
+PLATE Portrait
+PLATE BreakRoom
+PLATE PowerRoom
+PLATE Cellar
+PLATE RoadHouse
+PLATE Weather0
+CHECK PASS weather 0
+PLATE Weather1
+CHECK PASS weather 1
+PLATE Weather2
+CHECK PASS weather 2
+PLATE Weather3
+CHECK PASS weather 3
+CHECK PASS fog visibility
+PLATE Weather4
+CHECK PASS weather 4
+PLATE Weather5
+CHECK PASS weather 5
+CHECK PASS snow on ground
+VISUAL TEST FINISHED
+CHECK PASS 3 Blender emitters
+CHECK PASS voice and score banks
+CHECK PASS Russian dialogue 1
+CHECK PASS Russian dialogue 2
+CHECK PASS Russian dialogue 3
+CHECK PASS Russian dialogue 4
+CHECK PASS Russian dialogue 5
+CHECK PASS Russian dialogue 6
+CHECK PASS Russian dialogue 7
+CHECK PASS Russian dialogue 8
+CHECK PASS Russian dialogue 9
+CHECK PASS Russian dialogue 10
+CHECK PASS Russian dialogue 11
+CHECK PASS Russian dialogue 12
+CHECK PASS Russian dialogue 13
+CHECK PASS Russian dialogue 14
+CHECK PASS voiced customer 0
+CHECK PASS voiced customer 1
+CHECK PASS voiced customer 2
+CHECK PASS voiced customer 3
+CHECK PASS voiced customer 4
+CHECK PASS voiced customer 5
+CHECK PASS voiced customer 6
+CHECK PASS voiced customer 7
+CHECK PASS voiced customer 8
+CHECK PASS voiced customer 9
+CHECK PASS epilogue and mail 0
+CHECK PASS epilogue and mail 1
+CHECK PASS epilogue and mail 2
+CHECK PASS epilogue and mail 3
+CHECK PASS epilogue and mail 4
+CHECK PASS 32 second aligned stems
+CHECK PASS phone queue while time paused
+M7 SOUND  48000 Hz, DSP 23,5093333333333 voice 12700
+CHECK PASS voice advances and ducks score
+M7 SOUND peak 0,3699106
+CHECK PASS nonzero listener signal
+CHECK PASS dialogue mute
+CHECK PASS cashier reply
+CHECK PASS manager response
+CHECK PASS end conversation
+CHECK PASS alternate cashier
+CHECK PASS radio channel 0
+CHECK PASS radio channel 1
+CHECK PASS radio channel 2
+CHECK PASS reversed radio PCM
+CHECK PASS radio off resolves rule
+CHECK PASS wall test and reverb zones
+CHECK PASS pursuit layer active
+AUDIO TEST FINISHED
+CHECK PASS legacy slot migration
+CHECK PASS premiere gate 1
+CHECK PASS premiere gate 2
+CHECK PASS premiere gate 3
+CHECK PASS premiere gate 4
+CHECK PASS premiere gate 5
+CHECK PASS premiere gate 6
+CHECK PASS premiere gate 7
+CHECK PASS premiere gate 8
+CHECK PASS premiere gate 9
+CHECK PASS premiere gate 10
+CHECK PASS premiere gate 11
+CHECK PASS premiere gate 12
+CHECK PASS premiere gate 13
+CHECK PASS purchase waits for dawn
+CHECK PASS four campaign models
+CHECK PASS chapter reset 1
+CHECK PASS premiere 1
+CHECK PASS one answer 1
+CHECK PASS quest 1
+CHECK PASS reward once 1
+CHECK PASS one wage 1
+CHECK PASS serialized night 1
+CHECK PASS chapter reset 2
+CHECK PASS premiere 2
+CHECK PASS one answer 2
+CHECK PASS quest 2
+CHECK PASS reward once 2
+CHECK PASS one wage 2
+CHECK PASS serialized night 2
+CHECK PASS chapter reset 3
+CHECK PASS premiere 3
+CHECK PASS one answer 3
+CHECK PASS restored stock
+CHECK PASS quest 3
+CHECK PASS reward once 3
+CHECK PASS one wage 3
+CHECK PASS serialized night 3
+CHECK PASS chapter reset 4
+CHECK PASS premiere 4
+CHECK PASS one answer 4
+CHECK PASS quest 4
+CHECK PASS reward once 4
+CHECK PASS one wage 4
+CHECK PASS serialized night 4
+CHECK PASS chapter reset 5
+CHECK PASS premiere 5
+CHECK PASS one answer 5
+CHECK PASS quest 5
+CHECK PASS reward once 5
+CHECK PASS one wage 5
+CHECK PASS serialized night 5
+CHECK PASS chapter reset 6
+CHECK PASS premiere 6
+CHECK PASS one answer 6
+CHECK PASS quest 6
+CHECK PASS reward once 6
+CHECK PASS one wage 6
+CHECK PASS serialized night 6
+CHECK PASS chapter reset 7
+CHECK PASS premiere 7
+CHECK PASS one answer 7
+CHECK PASS quest 7
+CHECK PASS reward once 7
+CHECK PASS one wage 7
+CHECK PASS serialized night 7
+CHECK PASS chapter reset 8
+CHECK PASS premiere 8
+CHECK PASS one answer 8
+CHECK PASS quest 8
+CHECK PASS reward once 8
+CHECK PASS one wage 8
+CHECK PASS serialized night 8
+CHECK PASS chapter reset 9
+CHECK PASS premiere 9
+CHECK PASS one answer 9
+CHECK PASS quest 9
+CHECK PASS reward once 9
+CHECK PASS one wage 9
+CHECK PASS serialized night 9
+CHECK PASS chapter reset 10
+CHECK PASS premiere 10
+CHECK PASS one answer 10
+CHECK PASS quest 10
+CHECK PASS reward once 10
+CHECK PASS one wage 10
+CHECK PASS serialized night 10
+CHECK PASS chapter reset 11
+CHECK PASS premiere 11
+CHECK PASS one answer 11
+CHECK PASS quest 11
+CHECK PASS reward once 11
+CHECK PASS one wage 11
+CHECK PASS serialized night 11
+CHECK PASS chapter reset 12
+CHECK PASS premiere 12
+CHECK PASS one answer 12
+CHECK PASS quest 12
+CHECK PASS reward once 12
+CHECK PASS one wage 12
+CHECK PASS serialized night 12
+CHECK PASS chapter reset 13
+CHECK PASS premiere 13
+CHECK PASS one answer 13
+CHECK PASS quest 13
+CHECK PASS reward once 13
+CHECK PASS one wage 13
+CHECK PASS serialized night 13
+CHECK PASS chapter reset 14
+CHECK PASS premiere 14
+CHECK PASS one answer 14
+CHECK PASS quest 14
+CHECK PASS reward once 14
+CHECK PASS locked routes before evidence
+CHECK PASS wrong switch
+CHECK PASS source still needs names
+CHECK PASS relay release
+CHECK PASS one wage 14
+CHECK PASS serialized night 14
+CHECK PASS dawn checkpoint
+CHECK PASS ending 0 Свобода
+CHECK PASS staged ending 0
+CHECK PASS ending 1 Новый сотрудник
+CHECK PASS staged ending 1
+CHECK PASS ending 2 Управляющий
+CHECK PASS staged ending 2
+CHECK PASS ending 3 Моя собственность
+CHECK PASS staged ending 3
+CHECK PASS ending 4 Разорванный цикл
+CHECK PASS staged ending 4
+CHECK PASS no ownership without funds
+CHECK PASS persist ownership into endless
+CHECK PASS peaceful campaign bypass
+CAMPAIGN TEST FINISHED
+CHECK PASS incident 1 Манекен
+CHECK PASS incident 2 Падение
+CHECK PASS incident 3 За стеклом
+CHECK PASS incident 4 Силуэт
+CHECK PASS incident 5 Пустой зал
+CHECK PASS incident 6 Холод
+CHECK PASS incident 7 Сырые следы
+CHECK PASS incident 8 Подмена
+CHECK PASS incident 9 Обратный ход
+CHECK PASS incident 10 Сменщик
+CHECK PASS incident 11 Шаги
+CHECK PASS incident 12 Смех
+CHECK PASS incident 13 Три удара
+CHECK PASS incident 14 Шёпот
+CHECK PASS incident 15 Телефон
+CHECK PASS incident 16 Телевизор
+CHECK PASS incident 17 Крик
+CHECK PASS incident 18 Скрежет
+CHECK PASS incident 19 Дыхание
+CHECK PASS incident 20 Селектор
+CHECK PASS incident 21 Безликий
+CHECK PASS incident 22 Улыбка
+CHECK PASS incident 23 Повтор
+CHECK PASS incident 24 Задом наперёд
+CHECK PASS incident 25 Без отражения
+CHECK PASS incident 26 Статуя
+CHECK PASS incident 27 Будущая серия
+CHECK PASS incident 28 Отсутствующий товар
+CHECK PASS incident 29 Исчезновение
+CHECK PASS incident 30 Подражатель
+CHECK PASS incident 31 Авария
+CHECK PASS incident 32 Вентиляция
+CHECK PASS incident 33 Задняя дверь
+CHECK PASS incident 34 Красный свет
+CHECK PASS incident 35 Чёрная машина
+CHECK PASS incident 36 Подвал
+CHECK PASS incident 37 Блокировка
+CHECK PASS incident 38 Погоня
+CHECK PASS incident 39 Лабиринт
+CHECK PASS incident 40 Завтрашняя запись
+CHECK PASS revert transient effects
+CHECK PASS rig 0
+CHECK PASS faceless repelled by torch
+CHECK PASS rig 1
+CHECK PASS rig 2
+CHECK PASS rig 3
+CHECK PASS mannequin freezes in sight
+CHECK PASS mannequin moves out of view
+CHECK PASS rig 4
+CHECK PASS rig 5
+CHECK PASS CAM 03 sees actual mannequin
+CHECK PASS faceless disguise
+CHECK PASS faceless reveal
+CHECK PASS refusal sends visitor away
+CHECK PASS impostor trap
+CHECK PASS saved phenomenon history
+CHECK PASS no anomalies in calm mode
+HORROR TEST FINISHED
+CHECK PASS monitor reachable
+CHECK PASS no terminal without power
+CHECK PASS desktop live preview
+CHECK PASS finger contact with key
+CHECK PASS mouse hand alignment
+CHECK PASS screen magnification
+CHECK PASS catalog via screen ray
+CHECK PASS supplier through office
+CHECK PASS invoice cancel
+CHECK PASS terminal price updates
+CHECK PASS office transfer
+CHECK PASS sale ledger
+CHECK PASS sales analytics
+CHECK PASS upgrade extra camera
+CHECK PASS open video console
+CHECK PASS single feed 0
+CHECK PASS single feed 1
+CHECK PASS single feed 2
+CHECK PASS single feed 3
+CHECK PASS single feed 4
+CHECK PASS single feed 5
+CHECK PASS single feed 6
+CHECK PASS single feed 7
+CHECK PASS single feed 8
+CHECK PASS single feed 9
+CHECK PASS single feed 10
+CHECK PASS moving visitor detected
+CHECK PASS zoom night mode
+CHECK PASS photo gallery
+CHECK PASS security app
+CHECK PASS disconnect camera line
+CHECK PASS video disabled on signal loss
+CHECK PASS unknown photo from camera
+CHECK PASS camera only anomaly
+CHECK PASS camera evidence recorded
+CHECK PASS map to warehouse feed
+CHECK PASS archive document
+CHECK PASS music station
+CHECK PASS office save and restore
+CHECK PASS stop video on exit
+OFFICE TEST FINISHED
+CHECK PASS cursor 0
+CHECK PASS cursor 1
+CHECK PASS cursor 2
+CHECK PASS drag projection
+CHECK PASS orientation
+CHECK PASS position
+CHECK PASS scan
+CHECK PASS duplicate
+CHECK PASS total
+CHECK PASS gesture ended
+CHECK PASS payment open
+CHECK PASS gesture ended
+CHECK PASS onscreen key8
+CHECK PASS ray key8
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key11
+CHECK PASS ray key11
+CHECK PASS gesture ended
+CHECK PASS wrong card total
+CHECK PASS gesture ended
+CHECK PASS onscreen key0
+CHECK PASS ray key0
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key6
+CHECK PASS ray key6
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key0
+CHECK PASS ray key0
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key8
+CHECK PASS ray key8
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key11
+CHECK PASS ray key11
+CHECK PASS gesture ended
+CHECK PASS terminal amount
+CHECK PASS gesture ended
+CHECK PASS onscreen offer
+CHECK PASS ray offer
+CHECK PASS onscreen reader
+CHECK PASS drop reader
+CHECK PASS gesture ended
+CHECK PASS authorization only
+CHECK PASS gesture ended
+CHECK PASS onscreen return
+CHECK PASS ray return
+CHECK PASS onscreen offer
+CHECK PASS drop offer
+CHECK PASS gesture ended
+CHECK PASS return card
+CHECK PASS gesture ended
+CHECK PASS onscreen print
+CHECK PASS ray print
+CHECK PASS gesture ended
+CHECK PASS printed not booked
+CHECK PASS gesture ended
+CHECK PASS onscreen slip
+CHECK PASS ray slip
+CHECK PASS onscreen offer
+CHECK PASS drop offer
+CHECK PASS gesture ended
+CHECK PASS card posted
+CHECK PASS no duplicate
+CHECK PASS gesture ended
+CHECK PASS onscreen key0
+CHECK PASS ray key0
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key6
+CHECK PASS ray key6
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key0
+CHECK PASS ray key0
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key8
+CHECK PASS ray key8
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen key11
+CHECK PASS ray key11
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen offer
+CHECK PASS ray offer
+CHECK PASS onscreen reader
+CHECK PASS drop reader
+CHECK PASS gesture ended
+CHECK PASS declined to cash
+CHECK PASS gesture ended
+CHECK PASS onscreen offer
+CHECK PASS ray offer
+CHECK PASS onscreen slot
+CHECK PASS drop slot
+CHECK PASS gesture ended
+CHECK PASS drawer open
+CHECK PASS gesture ended
+CHECK PASS onscreen cash4
+CHECK PASS ray cash4
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS missed drop
+CHECK PASS gesture ended
+CHECK PASS onscreen change
+CHECK PASS ray change
+CHECK PASS onscreen offer
+CHECK PASS drop offer
+CHECK PASS gesture ended
+CHECK PASS wrong change returned
+CHECK PASS gesture ended
+CHECK PASS onscreen cash4
+CHECK PASS ray cash4
+CHECK PASS gesture ended
+CHECK PASS undo note
+CHECK PASS gesture ended
+CHECK PASS onscreen cash4
+CHECK PASS ray cash4
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen cash4
+CHECK PASS ray cash4
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen cash3
+CHECK PASS ray cash3
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS resume drawer
+CHECK PASS drawer JSON
+CHECK PASS gesture ended
+CHECK PASS onscreen cash3
+CHECK PASS ray cash3
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen cash3
+CHECK PASS ray cash3
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen cash1
+CHECK PASS ray cash1
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen cash0
+CHECK PASS ray cash0
+CHECK PASS gesture ended
+CHECK PASS exact change
+CHECK PASS gesture ended
+CHECK PASS onscreen change
+CHECK PASS ray change
+CHECK PASS onscreen offer
+CHECK PASS drop offer
+CHECK PASS gesture ended
+CHECK PASS cash settled
+CHECK PASS gesture ended
+CHECK PASS onscreen roll
+CHECK PASS ray roll
+CHECK PASS gesture ended
+CHECK PASS replace roll
+CHECK PASS gesture ended
+CHECK PASS onscreen print
+CHECK PASS ray print
+CHECK PASS gesture ended
+CHECK PASS gesture ended
+CHECK PASS onscreen slip
+CHECK PASS ray slip
+CHECK PASS onscreen offer
+CHECK PASS drop offer
+CHECK PASS gesture ended
+CHECK PASS cash posted
+POS TEST FINISHED
+CHECKOUT TEST FINISHED
+CHECK PASS reject unfunded shipment
+CHECK PASS supplier invoice
+CHECK PASS cancel in transit
+CHECK PASS transit delay
+CHECK PASS dock queue
+CHECK PASS interact with carton on conveyor
+CHECK PASS receive and release berth
+CHECK PASS place case on table
+CHECK PASS tape and flaps
+CHECK PASS raycast sixth facing 0/5
+CHECK PASS item and facing validation
+CHECK PASS occupied slot preview
+CHECK PASS return held unit
+CHECK PASS noncontiguous facing
+CHECK PASS fill respects capacity
+CHECK PASS reload partial carton with unit in hand
+CHECK PASS shopper takes oldest unit
+CHECK PASS empty carton removed
+CHECK PASS customer reaches for product
+CHECK PASS squat with feet near floor
+CHECK PASS product transferred to basket
+CHECK PASS selective expiry
+CHECK PASS cold chain blocked without power
+CHECK PASS cold chain restored
+CHECK PASS open refrigerated section
+CHECK PASS 113 sections and facing boundaries
+CHECK PASS legacy stock migration
+DELIVERY TEST FINISHED
+CHECK PASS initial cleaning state
+CHECK PASS mop physical contact and render texture
+CHECK PASS partial wipe under head
+CHECK PASS save partial dirt mask
+CHECK PASS dirty mop blocks cleaning
+CHECK PASS rinse mop in bucket
+CHECK PASS reachable wash station
+CHECK PASS change water
+CHECK PASS window needs detergent
+CHECK PASS spray on window
+CHECK PASS sponge wipes soaped glass
+CHECK PASS nine kinds of dirt
+CHECK PASS vacuum contact with dust
+CHECK PASS clean surface 0
+CHECK PASS clean surface 1
+CHECK PASS clean surface 6
+CHECK PASS clean surface 3
+CHECK PASS clean surface 7
+CHECK PASS clean surface 8
+CHECK PASS sweep glass into pile
+CHECK PASS full bag blocks collection
+CHECK PASS scoop shards into sack
+CHECK PASS clean store and bag contents
+CHECK PASS outdoor waste container
+CHECK PASS dispose outside
+CHECK PASS new dirt over time
+CLEANING TEST FINISHED

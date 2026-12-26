@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ночная смена · Кадры из игры</title>
+<style>
+*{box-sizing:border-box}body{background:#091416;color:#fff4db;font-family:"Segoe UI",sans-serif;margin:0}main{width:min(1280px,94%,140vh);margin:2.4vh auto 4vh}header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;border-top:3px solid #ee5534;padding-top:12px}h1{font-size:clamp(23px,3vw,34px);line-height:1.05;letter-spacing:-.03em;margin:0}small,#count{font:13px Consolas,monospace;letter-spacing:.11em;color:#eaa658}nav{padding:16px 0;gap:6px}button{background:#162b2e;border:1px solid #244548;color:#d9ebe5;cursor:pointer;font:600 14px "Segoe UI",sans-serif;padding:.56em .95em;border-radius:4px}button[aria-pressed=true]{color:#102a29;background:#ffc26d;border-color:#ffc26d}button:focus-visible,button:hover,a:focus-visible{outline:2px solid #6bddc1;outline-offset:1px}img{display:block;width:100%;aspect-ratio:16/9;background:#081113;object-fit:contain}footer{margin:12px 0}#title{font-size:18px;font-weight:600;flex:1}#thumbs{display:flex;overflow:auto;gap:8px;padding:4px 2px 9px}#thumbs button{width:clamp(92px,10vw,128px);padding:2px;flex:none;background:transparent}#thumbs [aria-pressed=true]{border:2px solid #ffc26d}#thumbs img{opacity:.68}#thumbs [aria-pressed=true] img,#thumbs button:hover img{opacity:1}p{font-size:13px;color:#8da9a4}a{display:block}footer button{font-size:18px;padding:4px 16px}
+</style>
+<main>
+<header><h1>Ночная смена</h1><small>ТРАССА М7　·　АЛЬФА 0.14</small></header>
+<nav aria-label="Разделы"></nav>
+<a id="full" href="MarketRain.png" title="Открыть в исходном размере"><img id="shot" src="MarketRain.png" alt="Фасад после полуночи"></a>
+<footer><span id="count"></span><span id="title" aria-live="polite"></span><button aria-label="Назад" id="back">←</button><button aria-label="Вперёд" id="next">→</button></footer>
+<div id="thumbs"></div>
+<p>Кадры из Windows-сборки · 1280 × 720 · Стрелки на клавиатуре переключают кадры. Нажмите на большой снимок, чтобы открыть его отдельно.</p>
+</main>
+<script>
+const groups={"Смена":[["Title","Главное меню"],["Telephone","Телефон у кассы"],["Incoming","Входящий звонок"],["PickUp","Снятие трубки"],["NightCaller","Неизвестный номер"],["PhoneChoices","Разговор с управляющим"],["PauseMenu","Пауза"],["Dispatch","Зона приёмки"],["PowerRoom","Аварийное питание"],["BreakRoom","Комната персонала"],["Inside","За стойкой"],["Annex","Склад у приёмки"],["Jump","Скример при поимке"]],"Магазин":[["MarketRain","Фасад после полуночи"],["Threshold","Автоматические двери"],["Hall","Торговый зал"],["Register","За кассой"],["Brands","Оформление упаковок"],["Cold","Холодильники"],["Coffee","Кофемашина и банкомат"],["BreakRoom","Комната персонала"],["PowerRoom","Резервное питание"],["Cellar","Подвал"]],"Руки":[["Hands","Спокойная поза"],["Flashlight","Фонарик"],["Grip","Сканирование"],["TapCard","Банковская карта"],["GiveChange","Сдача"],["GiveReceipt","Чек"],["Unpacking","Вскрытие коробки"],["Placement","Выкладка"],["Mopping","Швабра"],["Sponge","Губка"],["Typing","Клавиатура и мышь"]],"Покупатели":[["Portrait","Лицо и причёска"],["Crew","Примерка одежды и аксессуаров"],["Visitor","У кассы"],["Shopping","В торговом зале"]],"За витриной":[["Weather0","Ясная ночь"],["Weather1","Ливень"],["Weather2","Вспышка молнии"],["Weather3","Туман"],["Weather4","Ветер"],["Weather5","Снег"],["RoadHouse","Дом у трассы"]]};
+const get=id=>document.getElementById(id);
+let items,index=0;
+function select(i){
+ index=(i+items.length)%items.length;
+ const [name,title]=items[index];
+ get("shot").src=get("full").href=name+".png";
+ get("shot").alt=get("title").textContent=title;
+ get("count").textContent=[index+1,items.length].map(n=>String(n).padStart(2,"0")).join(" / ");
+ const row=get("thumbs");
+ Array.from(row.children).forEach((btn,j)=>btn.setAttribute("aria-pressed",j===index));
+ const active=row.children[index];
+ row.scrollLeft+=active.getBoundingClientRect().left-row.getBoundingClientRect().left-row.clientWidth/2+active.offsetWidth/2;
+}
+function show(section){
+ document.querySelectorAll("nav button").forEach(btn=>btn.setAttribute("aria-pressed",btn.textContent===section));
+ items=groups[section];get("thumbs").replaceChildren();
+ items.forEach(([key,title],i)=>{
+  let b=document.createElement("button"),img=new Image();
+  img.src=key+".png";img.alt=b.title=title;b.append(img);b.onclick=()=>select(i);get("thumbs").append(b);
+ });
+ select(0);
+}
+Object.keys(groups).forEach(section=>{let b=document.createElement("button");b.textContent=section;b.onclick=()=>show(section);document.querySelector("nav").append(b)});
+get("back").onclick=()=>select(index-1);get("next").onclick=()=>select(index+1);
+document.addEventListener("keydown",ev=>{if(["ArrowLeft","ArrowRight"].includes(ev.key)){ev.preventDefault();select(index+(ev.key==="ArrowLeft"?-1:1))}});
+show(Object.keys(groups)[0]);
+</script>
+</html>

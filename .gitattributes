@@ -1,0 +1,11 @@
+* text=auto
+*.fbx binary
+*.blend binary
+*.bytes binary
+*.png binary
+*.wav binary
+*.cs text eol=lf
+*.shader text eol=lf
+*.meta text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf

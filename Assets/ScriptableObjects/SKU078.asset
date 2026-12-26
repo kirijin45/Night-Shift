@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dba6c31b5cf6061499c860630b53abac, type: 3}
+  m_Name: SKU078
+  m_EditorClassIdentifier: Assembly-CSharp::ProductData
+  title: "\u0425\u043B\u0435\u0431\u0446\u044B"
+  category: "\u0421\u043D\u0435\u043A\u0438"
+  barcode: 4607000000078
+  storage: "\u0421\u0443\u0445\u0430\u044F \u043F\u043E\u043B\u043A\u0430"
+  description: "\u0421\u043D\u0435\u043A\u0438 \u2022 \u0425\u043B\u0435\u0431\u0446\u044B \u2022 \u0421\u0443\u0445\u0430\u044F \u043F\u043E\u043B\u043A\u0430"
+  cost: 546
+  price: 911
+  id: 78
+  life: 18
+  weight: 0.85
+  demand: 0.51
+  size: {x: 0.115, y: 0.23194066, z: 0.07419355}
+  model: {fileID: 8736205406235255528, guid: 3452312668fedfe4ca283e7dab9c8ce5, type: 3}
