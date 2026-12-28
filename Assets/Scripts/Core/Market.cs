@@ -23,12 +23,7 @@ public partial class GameManager {
  if(rows==5)DressModel("CrateStack",new(x,1.235f,z),90);
  GroundShade(new(x,0,z),1.7f,1.5f);
  }
- Prop("Спрятаться в шкафу",-14.34f,1.13f,21.49f,.95f,2.26f,1.47f,"263d41",Hide);
- foreach(float z in new[]{21.13f,21.85f}){
- Block("Дверца",new(-13.85f,1.14f,z),new(.035f,2.17f,.7f),"425756");
- for(int j=0;j<6;j++)Block("Жалюзи",new(-13.828f,1.72f+j*.043f,z),new(.017f,.021f,.41f),"101c20");
- Block("Ручка",new(-13.802f,1.07f,z-.21f),new(.06f,.21f,.04f),"b7ada0");
- }
+ BuildLocker(2);
  }
  Dictionary<string,Material> palette=new();
  List<NavMeshBuildSource> sources=new();

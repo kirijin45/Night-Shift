@@ -31,7 +31,7 @@ public partial class GameManager {
  void HighwayStop(){
  // The two story exhibits remain accessible along the original path.
  Block("Профиль",new(15,2.553f,-17.07f),new(4.92f,.37f,.14f),"1b353b");
- Label("M 7     •     EASTBOUND     /     14",new(15,2.562f,-16.971f),.209f,"fbd9a3",180);
+ Label("ТРАССА  М7     •     НА ВОСТОК     /     14",new(15,2.562f,-16.971f),.209f,"fbd9a3",180);
  Block("Светильник",new(15,2.638f,-17.62f),new(2.34f,.074f,.134f),"+f6ab5f");
  Lamp(new(15,2.324f,-17.53f),"ffb879",5.2f,5.4f,4);
  for(int j=0;j<3;j++){
@@ -45,7 +45,7 @@ public partial class GameManager {
  Block("Маршрут",new(18,2.86f,-17.567f),new(.738f,.648f,.092f),"b24927");
  Label("14",new(18,2.873f,-17.505f),.45f,"ffedc5",180);
  Block("Расписание",new(18,1.681f,-17.58f),new(.55f,.793f,.066f),"dccdae");
- for(int n=0;n<6;n++)Label(new[]{"M 7  /  CITY","20    15   45","21    15   45","22    15   45","23    15   45","00    14   --"}[n],new(18,1.95f-.107f*n,-17.538f),.062f,"211f1e",180);
+ for(int n=0;n<6;n++)Label(new[]{"М7  /  ГОРОД","20    15   45","21    15   45","22    15   45","23    15   45","00    14   --"}[n],new(18,1.95f-.107f*n,-17.538f),.062f,"211f1e",180);
  for(int s=-1;s<2;s+=2){
  float x=16+s*2.016f;
  Block("Сруб",new(x,1.5f,-41.043f),new(2.05f,3,.22f),"714c36",true);
@@ -131,7 +131,7 @@ public partial class GameManager {
  for(int j=0;j<2;j++){
  float x=j==0?-17:23;Block("Знак",new(x,1.42f,-19),new(.077f,2.84f,.077f),"666c74");
  Block("Знак",new(x,2.57f,-19),new(1.11f,1.39f,.104f),"ddd6bd");
- Label(j==0?"SPEED\nLIMIT\n  45":"M 7\nEAST",new(x,2.56f,-19.071f),.27f,"222938");
+ Label(j==0?"ЛИМИТ\n  60":"М 7\nВОСТОК",new(x,2.56f,-19.071f),.27f,"222938");
  }
  }
 

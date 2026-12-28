@@ -9,10 +9,11 @@ public class Atmosphere:MonoBehaviour {
  var cam=eye.GetUniversalAdditionalCameraData();cam.renderPostProcessing=true;cam.antialiasing=AntialiasingMode.FastApproximateAntialiasing;
  var v=gameObject.AddComponent<Volume>();v.isGlobal=true;v.priority=10;
  var p=ScriptableObject.CreateInstance<VolumeProfile>();v.sharedProfile=p;
- var glow=p.Add<Bloom>();glow.intensity.Override(.33f);glow.threshold.Override(.87f);glow.scatter.Override(.59f);
- var grade=p.Add<ColorAdjustments>();grade.contrast.Override(13);grade.saturation.Override(-14);grade.postExposure.Override(-.34f);
+ var glow=p.Add<Bloom>();glow.intensity.Override(.294f);glow.threshold.Override(1.02f);glow.scatter.Override(.64f);
+ var grade=p.Add<ColorAdjustments>();grade.contrast.Override(11);grade.saturation.Override(-9);grade.postExposure.Override(-.31f);
+ var balance=p.Add<WhiteBalance>();balance.temperature.Override(-3);balance.tint.Override(2);
  var tm=p.Add<Tonemapping>();tm.mode.Override(TonemappingMode.Neutral);
- var grain=p.Add<FilmGrain>();grain.intensity.Override(.105f);
- var edge=p.Add<Vignette>();edge.intensity.Override(.334f);edge.smoothness.Override(.55f);
+ var grain=p.Add<FilmGrain>();grain.intensity.Override(.066f);
+ var edge=p.Add<Vignette>();edge.intensity.Override(.286f);edge.smoothness.Override(.55f);
  }
 }

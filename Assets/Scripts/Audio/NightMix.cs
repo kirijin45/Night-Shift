@@ -65,7 +65,7 @@ public partial class GameManager {
  duck=Mathf.MoveTowards(duck,Speaking?.23f:1,Time.unscaledDeltaTime*(Speaking?5:1.04f));
  float music=vol[0]*duck*(paused?.32f:1);
  float stress=game&&!d.calm?Mathf.InverseLerp(15,86,d.fear):0;
- bool pursuit=game&&beast&&(d.monster==0||d.monster==1||d.monster==5);
+ bool pursuit=game&&HasThreat;
  float danger=pursuit?1:game&&(d.blackout||d.inside||d.rule>=0)?.62f:stress;
  float day=ending?(d.ending==1||d.ending==2?0:1):game?Mathf.SmoothStep(0,.66f,(d.elapsed-1320)/120):0;
  float baseGain=music*(game&&d.radio?.18f:1);
@@ -77,8 +77,9 @@ public partial class GameManager {
  RadioMix(game&&d.radio&&!d.blackout,music);
  float air=vol[1]*(paused?.13f:1)*(Speaking?.52f:1);
  bool outside=title||ending||P.z<0;
- FadeBed("draft",air*(outside?.27f:d.inside?.008f:.046f));
- FadeBed("rain",game&&d.weather is 1 or 2 or 5?air*(outside?.43f:d.inside?.013f:.119f):0);
+ float breeze=.66f+.76f*wind+.11f*wind*Mathf.Sin(Time.unscaledTime*.92f);
+ FadeBed("draft",air*(outside?.27f:d.inside?.008f:.046f)*breeze);
+ FadeBed("rain",game?air*(outside?.43f:d.inside?.013f:.119f)*Mathf.Clamp01(storm+.13f*snowfall):0);
  FadeBed("pipe",game&&d.inside?air*.29f:0);
  FadeBed("cool",game&&Live(1)?air*.129f:0);
  FadeBed("buzz",game&&Live(0)?air*.041f:0);

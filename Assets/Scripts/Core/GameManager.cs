@@ -42,9 +42,9 @@ public partial class GameManager:MonoBehaviour {
  if(beast)Destroy(beast.gameObject);beast=null;hunter=null;if(d.monster>=0){float age=N.phase,remain=d.attack;int step=N.step;Hunt(d.monster,d.lastMonster);N.phase=age;N.step=step;d.attack=remain;}
  InitFacings();RefreshDirt();Teleport(d.position);spawnIn=2;nextStep=0;selected=4;carrying=-1;flash.enabled=false;Joy();RestoreDeliveries();RefillBelt();UpdateLights();
  }
- void OnDestroy(){if(puddleRT)puddleRT.Release();if(reflection)reflection.Release();if(mirrorMat)Destroy(mirrorMat);if(raw)raw.Release();if(rt)rt.Release();if(filterCam)Destroy(filterCam);if(photoTex)Destroy(photoTex);if(shotTex)Destroy(shotTex);Time.timeScale=1;NavMesh.RemoveAllNavMeshData();}
+ void OnDestroy(){if(puddleRT)puddleRT.Release();if(cloudBank)Destroy(cloudBank);if(damp)Destroy(damp);if(terrazzoFilm)Destroy(terrazzoFilm);if(storeFilm)Destroy(storeFilm);foreach(var glow in litSurfaces)if(glow.material)Destroy(glow.material);if(reflection)reflection.Release();if(mirrorMat)Destroy(mirrorMat);if(raw)raw.Release();if(rt)rt.Release();if(filterCam)Destroy(filterCam);if(photoTex)Destroy(photoTex);if(shotTex)Destroy(shotTex);Time.timeScale=1;NavMesh.RemoveAllNavMeshData();}
  void Update(){
- if(runningRoute){RouteFrame();return;}if(stillView)return;PaceKeys();JumpTick();MixTick();BellTick();if(lifting||fastSale)return;if(puddleCam)puddleCam.enabled=false;
+ if(runningRoute){RouteFrame();return;}if(stillView)return;PaceKeys();JumpTick();MixTick();BellTick();if(puddleCam)puddleCam.enabled=false;if(lifting||fastSale)return;
  if(mirrorEye)mirrorEye.enabled=false;
  if(screen=="Финал"){DawnView();return;}
  if(freightBusy)return;

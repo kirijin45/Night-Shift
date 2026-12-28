@@ -1,0 +1,16 @@
+RUN difficulty 2
+RUN night=1 goal=True seconds=24,5 sales=21 revenue=205 order=0 incidents=0 hunts=3 violations=0 peak=7,2 elapsed=1440,1 last=register at=(-5.00, 0.12, 2.00)
+RUN night=2 goal=True seconds=31,6 sales=22 revenue=208 order=0 incidents=6 hunts=3 violations=0 peak=6,7 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=3 goal=True seconds=28,6 sales=20 revenue=203 order=0 incidents=5 hunts=3 violations=0 peak=7,2 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=4 goal=True seconds=53,0 sales=21 revenue=263 order=0 incidents=6 hunts=3 violations=0 peak=7,6 elapsed=1440,0 last=register at=(-5.40, 0.08, 2.05)
+RUN night=5 goal=True seconds=29,5 sales=19 revenue=202 order=0 incidents=5 hunts=3 violations=0 peak=12,0 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=6 goal=True seconds=31,6 sales=13 revenue=149 order=0 incidents=6 hunts=4 violations=0 peak=9,9 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=7 goal=True seconds=7,3 sales=15 revenue=185 order=0 incidents=7 hunts=4 violations=0 peak=9,0 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=8 goal=True seconds=28,5 sales=20 revenue=196 order=0 incidents=7 hunts=4 violations=0 peak=12,7 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=9 goal=True seconds=39,0 sales=17 revenue=203 order=0 incidents=7 hunts=4 violations=0 peak=12,7 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=10 goal=True seconds=32,9 sales=14 revenue=156 order=38 incidents=8 hunts=7 violations=1 peak=89,6 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=11 goal=True seconds=23,6 sales=19 revenue=243 order=39 incidents=8 hunts=5 violations=0 peak=29,1 elapsed=1440,0 last=register at=(-5.27, 0.08, 2.03)
+RUN night=12 goal=True seconds=34,6 sales=18 revenue=180 order=39 incidents=8 hunts=5 violations=0 peak=16,3 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=13 goal=True seconds=27,1 sales=14 revenue=174 order=29 incidents=9 hunts=6 violations=0 peak=19,7 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN night=14 goal=True seconds=60,6 sales=16 revenue=166 order=0 incidents=9 hunts=6 violations=0 peak=18,2 elapsed=1440,0 last=register at=(-5.26, 0.08, 2.04)
+RUN FINISHED missed=0 ending=2 total=249

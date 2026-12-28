@@ -34,6 +34,14 @@ public partial class GameManager {
  ScreenCapture.CaptureScreenshot("Flashlight.png");Debug.Log("PLATE Flashlight");yield return new WaitForSecondsRealtime(.32f);
  flash.enabled=false;torchLift=0;RestPose();hands.localPosition=Vector3.zero;
  yield return Picture("MarketRain",new(-6,1.63f,-16),new(0,2.1f,0),55);
+ Require(films[0].enabled&&films[1].enabled&&puddleRT.width==512&&damp.shader.isSupported,"wet asphalt and highway");
+ Require(cloudBank.width==128&&waterSky.shader.isSupported&&drops!=flakes&&drift&&splashes.main.gravityModifier.constant>0,"clouds wind and precipitation");
+ Require(studio.ContainsKey("LampHead")&&studio.ContainsKey("LayBy")&&mastBeacon&&shelfStrips.Count==10,"BlueHour Blender library");
+ Require(flickeringTube&&weakBallast&&flickeringTube.gameObject.activeSelf==weakBallast.enabled,"linked ballast");
+ Require(flash.shadows==LightShadows.Soft&&RenderSettings.ambientMode==UnityEngine.Rendering.AmbientMode.Trilight,"shadow lighting and ambient");
+ Require(pane.shader.isSupported&&coldGlass.GetFloat("_Chilled")==1,"wet and cold glazing");
+ yield return Picture("RainWalk",new(-3.9f,.94f,-9.6f),new(-.33f,1.57f,-.2f),62);
+ yield return Picture("RainWindow",new(-2.44f,1.58f,1.17f),new(-7,1.02f,-8.4f),66);
  yield return Picture("Threshold",new(6,.99f,-8.6f),new(1.7f,2.2f,0),68);
  d.weather=0;storm=0;wet=0;
  Require(studio.ContainsKey("CrateStack")&&studio.ContainsKey("ClockSteel")&&titleArt&&windowSign.shader.isSupported,"NightWorks assets");
@@ -42,6 +50,14 @@ public partial class GameManager {
  yield return Picture("Telephone",new(-3.55f,1.58f,2.59f),phonePoint,58);
  yield return Picture("Annex",new(-10.16f,1.56f,21.45f),new(-13.58f,1.14f,19.75f),75);
  yield return Picture("Hall",new(-2,1.63f,1.19f),new(1,1.33f,8),65);
+ Require(films[2].enabled&&terrazzoFilm.GetTexture("_Finish")&&shelfStrips.TrueForAll(t=>t.activeSelf),"polished floor and shelf strips");
+ d.zones[0]=false;ClimateTick();
+ Require(shelfStrips.TrueForAll(t=>!t.activeSelf)&&weakBallast&&!weakBallast.enabled&&!flickeringTube.gameObject.activeSelf,"shelf lighting follows breaker");
+ yield return Picture("Emergency",new(-2,1.63f,1.19f),new(1,1.33f,8),65);
+ d.zones[0]=true;d.zones[1]=false;ClimateTick();
+ Require(litSurfaces.TrueForAll(q=>q.zone!=1||q.material.GetColor("_EmissionColor").maxColorComponent<.001f),"unpowered coolers go dark");
+ d.zones[1]=true;
+ yield return Picture("LowAisle",new(-1.3f,.93f,4.35f),new(3.83f,1.36f,7),61);
  yield return Picture("Brands",new(-8.29f,.953f,5.44f),new(-8.35f,.83f,6.66f),54);
  yield return Picture("Cold",new(-3.64f,1.55f,13.07f),new(.01f,1.28f,15.2f));
  yield return Picture("Register",new(-6,1.69f,2.52f),new(-4.83f,1.08f,3.54f),62);
@@ -68,7 +84,10 @@ public partial class GameManager {
  if(i==3)Require(fogSheet.enabled&&haze.shader.isSupported&&haze.GetVector("_FogState").x>.95f,"fog visibility");
  if(i==5)Require(flurries.TrueForAll(f=>f.enabled)&&frost.shader.isSupported,"snow on ground");
  }
- snowCover=0;d.weather=1;stillView=false;Begin(true);Show("");Debug.Log("VISUAL TEST FINISHED");
+ snowCover=0;d.weather=0;snowfall=0;flakes.Clear();d.elapsed=1434;wet=.53f;
+ yield return Picture("FirstLight",new(9.2f,1.38f,-6.76f),new(16,3.8f,-26),63);
+ Require(moon.intensity>.96f&&moon.color.r>moon.color.b,"dawn colour and luminance");
+ d.weather=1;stillView=false;Begin(true);Show("");Debug.Log("VISUAL TEST FINISHED");
  }
 
 }

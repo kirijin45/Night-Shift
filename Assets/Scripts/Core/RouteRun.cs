@@ -67,7 +67,7 @@ public partial class GameManager {
  routeAction="watch";
  if(N.phase<1.1f)return;
  eye.transform.LookAt(beast.transform.position+Vector3.up*1.41f);
- flash.enabled=d.monster==0&&d.battery>0;
+ flash.enabled=(d.monster==0||d.monster==6)&&d.battery>0;
  if(flash.enabled)d.battery=Mathf.Max(0,d.battery-dt*(d.difficulty+1)*.08f);
  return;
  }

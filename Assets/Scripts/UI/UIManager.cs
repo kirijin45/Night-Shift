@@ -68,19 +68,19 @@ public partial class GameManager {
  L("НОЧЬ   "+d.night.ToString("00"),44,54,107,14,"f9b37e");
  if(flash.enabled||d.battery<20)L("Фонарь  "+(int)d.battery+"%",1110,29,157,16,"fff0c9");
  if(d.fear>=60)L("Страх  "+(int)d.fear+"%",1110,56,157,16,"f7896e");
- if(Ringing&&!d.hidden){RectFill(924,102,326,43,"081014dc");RectFill(924,102,3,43,phoneLamp.gameObject.activeSelf?"ff8648":"985940");L(d.elapsed>=1080?"После 04:00 трубку не берите":heldCase?"Звонок у кассы":"Звонок у кассы       T    Ответить",941,111,303,17,"ffdfaf");}
- RectFill(638,358,4,4,hint==""?"ffffff88":"ffdc9c");
+ if(Ringing&&!d.hidden&&!HasThreat){RectFill(924,102,326,43,"081014dc");RectFill(924,102,3,43,phoneLamp.gameObject.activeSelf?"ff8648":"985940");L(d.elapsed>=1080?"После 04:00 трубку не берите":heldCase?"Звонок у кассы":"Звонок у кассы       T    Ответить",941,111,303,17,"ffdfaf");}
+ if(!d.hidden)RectFill(638,358,4,4,hint==""?"ffffff88":"ffdc9c");
  if(AtLane&&Front!=null&&!d.hidden&&!AimingUnderTill()&&!AimingPhone()){
  string clue=CustomerClue(Front);
  CenterLine(express&&Front.phase==0?"E   Обслужить        R   Отказать        Shift + E   Вручную":"E   Касса       R   Отказать",581,18,"fff0cd");
  if(clue!="")CenterLine(clue,538,18,"ff936e");
- }else if(!focus&&hint!="")CenterLine(hint.Replace(" • ","   "),heldCase?638:397,18,"ffe6ba");
+ }else if(!focus&&hint!="")CenterLine(hint.Replace(" • ","   "),d.hidden?627:heldCase?638:HasThreat?594:397,18,"ffe6ba");
  if(notice>0)CenterLine(message.Replace(" • ","   "),76,19,"f6ebd9");
  if(d.rule>=0)CenterLine(rules[d.rule]+"   "+Mathf.Max(0,Mathf.CeilToInt((d.deadline-d.elapsed)/ClockSpeed))+" с",128,19,"ffa58a");
  if(!heldCase&&toolUntil>Time.time)CenterLine(toolsNames[d.bag[selected]],636,18,"fff5df");
  if(stamina<92){RectFill(35,671,146,3,"0a0a0ad4");RectFill(35,671,stamina*1.46f,3,"ebcd96");}
  FreightHud();CleanHud();HorrorOverlay();
- if(Story&&!S.closed[Ch]&&!heldCase&&!focus&&!HasThreat&&d.rule<0&&notice<=0){
+ if(!d.hidden&&Story&&!S.closed[Ch]&&!heldCase&&!focus&&!HasThreat&&d.rule<0&&notice<=0){
  RectFill(26,91,28,26,"e5c193");L("J",34,92,21,16,"152225");
  var shadow=new GUIStyle(GUI.skin.label){fontSize=16,wordWrap=true};
  shadow.normal.textColor=Color.black;GUI.Label(new Rect(65,93,305,85),Objective,shadow);

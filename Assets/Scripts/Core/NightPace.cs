@@ -17,7 +17,7 @@ public partial class GameManager {
  EntityRig jump;
  Light jumpLight;
  bool AtLane=>P.x>-7.55f&&P.x< -2.63f&&P.z>.7f&&P.z<3.19f&&!d.inside&&!heldCase;
- bool HasThreat=>beast&&d.monster is 0 or 1 or 5;
+ bool HasThreat=>beast&&d.monster is 0 or 1 or 5 or 6;
  void DisplayMode(bool full){
  var r=Screen.currentResolution;
  Screen.SetResolution(full?r.width:Mathf.Min(r.width,1280),full?r.height:Mathf.Min(r.height,720),full?FullScreenMode.FullScreenWindow:FullScreenMode.Windowed);
@@ -131,7 +131,8 @@ public partial class GameManager {
  t.localPosition=Vector3.zero;
  Vector3 goal=new(.014f*Mathf.Sin(age*67),.008f*Mathf.Sin(age*52),Mathf.Lerp(.91f,.297f,u));
  t.position+=eye.transform.TransformPoint(goal)-jump.face.position;
- jumpLight.intensity=.27f+.2f*Mathf.Sin(age*31);
+ jumpLight.intensity=.149f+.11f*Mathf.Sin(age*31);
+ if(jump.smile)jump.smile.localScale=new(1,.95f+.22f*u+.04f*Mathf.Sin(age*36),1);
  }
  void EndJump(){if(jumpLight)Destroy(jumpLight.gameObject);if(jump){jump.gameObject.SetActive(false);Destroy(jump.gameObject);}jump=null;}
 }

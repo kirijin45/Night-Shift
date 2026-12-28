@@ -21,16 +21,18 @@ Shader "M7/RoadFog" {
  float2 uv=i.pos.xy/_ScaledScreenParams.xy;
  float z=LinearEyeDepth(SampleSceneDepth(uv),_ZBufferParams);
  float3 ray=normalize(i.ray);
- float3 p=_WorldSpaceCameraPos+ray*min(z,32.);
- float2 noiseUV=(p.xz+float2(0,p.y*.6))*.022;
- float n=SAMPLE_TEXTURE2D(_Noise,sampler_Noise,noiseUV+float2(_Time.y*.012,0)).g;
- float feather=saturate(.58+n*1.65);
+ float3 p=_WorldSpaceCameraPos+ray*min(z,35.);
+ float2 noiseUV=(p.xz+float2(0,p.y*.68))*.014;
+ half2 noise=SAMPLE_TEXTURE2D(_Noise,sampler_Noise,noiseUV-float2(_FogState.w,0)).rg;
+ half detail=SAMPLE_TEXTURE2D(_Noise,sampler_Noise,noiseUV*.58-float2(_FogState.w*.72,.02)).b;
+ half feather=saturate(noise.x*.64+noise.y*.28+detail*.08);
  float reach=max(0,z-_FogState.z);
- float volume=1.-exp2(-reach*reach*.0052);
- float height=1.-smoothstep(.01,.85,ray.y);
- float alpha=volume*_FogState.x*(.52+.48*height)*lerp(.72,1.,feather);
- float3 tint=lerp(float3(.077,.116,.147),float3(.26,.205,.157),_FogState.y);
- return half4(tint*(.94+.28*feather),saturate(alpha));
+ half volume=1.-exp2(-reach*reach*.0035);
+ half bank=1.-smoothstep(.4,6.6,p.y);
+ half height=1.-smoothstep(.01,.72,ray.y);
+ half alpha=volume*_FogState.x*(.39+.32*height+.29*bank)*lerp(.58,1.,feather);
+ half3 tint=lerp(half3(.066,.094,.128),half3(.26,.205,.157),_FogState.y);
+ return half4(tint*(.84+.43*feather),saturate(alpha));
  }
  ENDHLSL
  }

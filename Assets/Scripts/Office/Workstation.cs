@@ -105,7 +105,7 @@ public partial class GameManager {
  }
  void OfficeTick(){
  if(!Live(3)||Vector3.Distance(P,new(6,0,20))>4.4f){LeaveOffice();Say("Сеанс прерван");return;}
- if(!testing&&k.escapeKey.wasPressedThisFrame){LeaveOffice();return;}
+ if(!testing&&k.escapeKey.wasPressedThisFrame){Disconnect();return;}
  DeskPose();
  if(enterTime<.55f)return;
  if(!testing){

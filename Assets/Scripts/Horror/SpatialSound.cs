@@ -30,6 +30,10 @@ public partial class GameManager {
  case 43:f=41+Mathf.Sin(t*6)*7;air=1.2f;env=.5f;break;
  case 44:f=390;air=1.1f;env=Mathf.Exp(-27*(t%.47f));break;
  case 45:f=122+21*Mathf.Sin(7*t);env=.65f*Mathf.Exp(-8*(t%.7f));break;
+ case 48: // fractured audio from the CCTV microphone
+ f=54+8*Mathf.Sin(t*14)+Mathf.Floor(t*9)%3*42;
+ env=Mathf.Sin(Mathf.PI*u)*(.16f+.53f*Mathf.Exp(-26*(t%.21f)));
+ air=1.84f;v=.18f*Mathf.Sin(t*3940);break;
  default:f=52+id;air=1;env=.6f;break;
  }
  phase+=f*2*Mathf.PI/hz;

@@ -21,8 +21,13 @@ public partial class GameManager {
  Bind(rack,()=>"Полка "+(n+1)+" • цены и запас",()=>Shelf(n));
  for(int side=-1;side<=1;side+=2)Block("Стойка",p+new Vector3(side*(w*.5f-.03f),1,0),new(.06f,2,.94f),"253d42");
  for(int j=0;j<4;j++)Block("Полка",p+new Vector3(0,.35f+j*.52f,-.2f),new(w,.07f,.65f),cold?"+bfecee":"e1d7bc");
- if(!cold)Block("Отдел",p+new Vector3(0,1.99f,-.27f),new(w,.24f,.06f),"1d4546");
- if(!cold)Label((r+1).ToString("00")+"    "+goods[9*r].category,p+new Vector3(0,2.035f,-.34f),.15f,"fff5df");
+ if(!cold){
+  Block("Отдел",p+new Vector3(0,2.025f,-.616f),new(w-.055f,.19f,.021f),"1b3d42");
+  Block("Кант",p+new Vector3(0,1.928f,-.619f),new(w-.055f,.009f,.023f),"bf8a51");
+  Block("Ценник",p+new Vector3(-1.168f,2.025f,-.628f),new(.25f,.19f,.009f),"d4985d");
+  Label((r+1).ToString("00"),p+new Vector3(-1.168f,2.024f,-.639f),.116f,"152a2c");
+  Label(goods[9*r].category,p+new Vector3(.057f,2.024f,-.638f),.121f,"fff5df");
+ }
  }
  for(int i=0;i<113;i++){
  int r=Rack(i),j=i-First(r);
@@ -31,12 +36,12 @@ public partial class GameManager {
  Block("Ценник",p+new Vector3(0,-.04f,-.196f),new(.79f,.087f,.011f),"ffdb79");
  for(int a=0;a<6;a++){packs[i,a]=Pack(i,p+new Vector3((a-2.5f)*.13f,0,0));Dress(packs[i,a],i);}
  }
- Prop("Касса",-5,.5f,3.55f,4,1,.85f,"264e54",Checkout);
+ Prop("Касса",-5,.5f,3.55f,4,1,.85f,"264e54",Checkout).GetComponent<Renderer>().enabled=false;
  Block("Лента",new(-5,1.01f,3.55f),new(4.1f,.04f,.93f),"17252b");
  AssemblePOS();
  var target=Prop("Касса • обслуживание",-6.31f,1.14f,3.54f,1.31f,.22f,.81f,"142533",Checkout);
  target.GetComponent<Renderer>().enabled=false;
- Prop("Под кассу",-6.6f,.68f,3.08f,.65f,.4f,.1f,"945034",Hide);
+ BuildTillCover();
  Prop("Замок входа",-1.7f,1.32f,.21f,.31f,.42f,.22f,"d55b34",LockDoor);
  Prop("Кофе • $2",4,1,1,1,2,1,"57352e",Tea);
  Prop("Банкомат",7,1,1,1,2,1,"28514a",()=>Show("Финансы"));
@@ -49,7 +54,7 @@ public partial class GameManager {
  Block("Полка радио",new(4.9f,.89f,21),new(.72f,.08f,.48f),"384548",true);
  foreach(int z in new[]{3,7,12})Model("CeilingPA",null,new(0,3.686f,z));
  Prop("Отдохнуть",9,.41f,19,1.3f,.82f,3,"855042",()=>{d.fear=0;d.elapsed+=15;});
- Prop("Шкаф • спрятаться",1,1.2f,22,1,2.4f,1,"445360",Hide);
+ BuildLocker(1);
  Exhibit("VoiceDeck","Кассета 14 / Б",new(3.1f,1.1f,20.8f),Tape);
  Note(0,new(7.65f,1.1f,20));Note(1,new(-8,1,20));
  Prop("Спуск в подвал",-1.8f,1.2f,22.72f,1.5f,2.4f,.22f,"08080b",Descend);

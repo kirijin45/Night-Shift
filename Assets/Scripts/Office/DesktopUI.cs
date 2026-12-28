@@ -76,7 +76,7 @@ public partial class GameManager {
  Txt("М7   /   МАРКЕТ",21,13,249,29,baseInk,51,true);
  Txt(app==12?"Накладные":app==13?"Снимки":appNames[app],307,13,500,35,paper,51,true);
  Txt("Смена "+d.night+"     "+Clock+"     "+Money(d.bank),820,15,444,27,amber,48);
- Btn("Выйти",1279,12,135,52,LeaveOffice);
+ Btn("Выйти",1279,12,135,52,Disconnect);
  BoxUI(0,77,277,682,"102530");
  for(int i=0;i<appNames.Length;i++){
  int id=i;int y=87+i*55;

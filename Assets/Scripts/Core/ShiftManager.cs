@@ -73,7 +73,7 @@ public partial class GameManager {
  }
  System.Collections.IEnumerator CheckPlayer(){
  Application.runInBackground=true;for(int frame=0;frame<50;frame++)yield return null;yield return new WaitForSecondsRealtime(2);ScreenCapture.CaptureScreenshot("Title.png");
- yield return new WaitForSecondsRealtime(1);yield return LineChecks();yield return PaceCheck();Show("Пауза");yield return null;ScreenCapture.CaptureScreenshot("PauseMenu.png");yield return new WaitForSecondsRealtime(.42f);yield return VisualChecks();yield return SoundChecks();yield return CampaignChecks();yield return HorrorChecks();yield return OfficeChecks();Smoke();
+ yield return new WaitForSecondsRealtime(1);yield return SignalChecks();yield return ShelterChecks();yield return PursuitChecks();yield return LineChecks();yield return PaceCheck();Show("Пауза");yield return null;ScreenCapture.CaptureScreenshot("PauseMenu.png");yield return new WaitForSecondsRealtime(.42f);yield return VisualChecks();yield return SoundChecks();yield return CampaignChecks();yield return HorrorChecks();yield return OfficeChecks();Smoke();
  yield return new WaitForSecondsRealtime(2);ScreenCapture.CaptureScreenshot("Inside.png");
  yield return new WaitForSecondsRealtime(1);Teleport(new(0,.1f,4));d.yaw=0;
  yield return new WaitForSecondsRealtime(1);ScreenCapture.CaptureScreenshot("Aisles.png");

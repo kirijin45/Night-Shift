@@ -20,7 +20,7 @@ public partial class GameManager {
  string CamLabel(int n)=>"CAM "+(n+1).ToString("00");
  string Stamp=>new System.DateTime(1998,10,14,22,0,0).AddDays(d.night-1).AddMinutes((effect==40&&cam==6?N.echoAt+Mathf.Repeat(d.elapsed-N.start,9):d.elapsed)/3).ToString("dd.MM.yyyy   HH:mm");
  bool BadSignal=>!Live(5)||(!d.calm&&d.night>=2&&Mathf.Repeat(d.elapsed+cam*13,87)>83.8f);
- bool GhostFrame=>!d.calm&&(cam==8&&d.night>=2||cam==9&&d.night>=3);
+ bool GhostFrame=>!d.calm&&(cam==8&&d.night>=2);
  void SetupCams(){
  rt=new RenderTexture(960,540,0);raw=new RenderTexture(960,540,24);rt.Create();raw.Create();
  filterCam=new Material(Resources.Load<Shader>("Surveillance"));
@@ -40,7 +40,7 @@ public partial class GameManager {
  }
  watcher.localScale=new(.87f,1.19f,.88f);
  foreach(var t in watcher.GetComponentsInChildren<Transform>(true))t.gameObject.layer=29;
- watcher.gameObject.SetActive(false);ResetTerminal();
+ watcher.gameObject.SetActive(false);SetupSignal();ResetTerminal();
  }
  void LogSecurity(string msg){
  OS.log.Insert(0,Clock+"   "+msg);if(OS.log.Count>12)OS.log.RemoveAt(12);
@@ -53,6 +53,7 @@ public partial class GameManager {
  if(display)display.gameObject.SetActive(Live(3));
  }
  void StopFeed(){
+ ResetSignal();
  if(pending>=0)lenses[pending].enabled=false;
  if(watcher)watcher.gameObject.SetActive(false);
  readyLens=pending=-1;nextFrame=signalTime=alarmUntil=anomalyUntil=0;
@@ -77,7 +78,7 @@ public partial class GameManager {
  filterCam.SetFloat("_Night",nightVision||attachment?1:0);
  filterCam.SetFloat("_Noise",attachment?.38f:frameAnomaly?.23f:!d.calm&&d.weather==2?.18f:.025f);
  filterCam.SetFloat("_Tick",Time.frameCount);Graphics.Blit(raw,rt,filterCam);
- readyLens=pending;pending=-1;
+ readyLens=pending;pending=-1;ReadSignal();
  if(frameAnomaly&&!attachment){
  if(anomalyUntil<Time.time)LogSecurity(CamLabel(cam)+" • силуэт");
  anomalyUntil=Time.time+1.4f;d.awards[25]=true;
@@ -89,8 +90,9 @@ public partial class GameManager {
  nextFrame=Time.time+(app==0?.25f:.1f);
  Camera lens=lenses[cam];if(cam==2)lens.transform.LookAt(d.rule==7&&beast?beast.transform.position+Vector3.up*1.35f:aims[2]);lens.fieldOfView=zoomLevel==0?71:zoomLevel==1?43:24;
  frameAnomaly=GhostFrame||attachment;
- if(frameAnomaly){
- var pos=cam==8?new Vector3(0,-9.99f,5):cam==9?new(15,0,-38):new(-2,0,5.3f);
+ if(SignalFrame){ExposeSignal(lens);frameAnomaly=true;}
+ else if(frameAnomaly){
+ var pos=new Vector3(0,-9.99f,5);
  watcher.GetComponent<ShopperRig>().face.localRotation=Quaternion.Euler(-9,Mathf.Sin(Time.time*.7f)*8,21+Mathf.Sin(Time.time)*5);
  watcher.position=pos;watcher.forward=Vector3.ProjectOnPlane(lens.transform.position-pos,Vector3.up).normalized;
  watcher.gameObject.SetActive(true);
@@ -145,12 +147,13 @@ public partial class GameManager {
  }
  void LiveUI(){
  for(int i=0;i<CamCount;i++){int n=i;Btn((i+1).ToString("00")+"   "+cams[i],301,99+54*i,254,48,()=>Tune(n),cam==i,20);}
+ if(SignalLive)BoxUI(539,118+54*SignalChannel,9,9,"ff733e");
  Picture(573,99,839,472);
  Btn("Зум   ×"+(zoomLevel+1),573,589,187,59,()=>zoomLevel=(zoomLevel+1)%3);
  Btn("Ночь",771,589,158,59,()=>nightVision=!nightVision,nightVision);
  Btn("Снимок",940,589,211,59,Snap);
  Btn("Галерея   "+OS.shots.Count,1163,589,249,59,()=>{ChooseShot(0);Navigate(13);});
- Txt("←   →   Канал      Пробел   Сохранить кадр",578,674,824,23,dim);
+ Txt(N.waiting?"CAM 02    /    Источник сигнала за пределами кадра":SignalLive&&!N.sighted?"Движение    /    "+CamLabel(SignalChannel)+"     "+cams[SignalChannel]:"←   →   Канал      Пробел   Сохранить кадр",578,674,824,23,N.waiting?amber:dim);
  }
  void Gallery(){
  if(shotTex)BoxUI(356,102,1008,567,"ffffff",shotTex);else Txt("Снимок недоступен",540,315,738,32,dim);

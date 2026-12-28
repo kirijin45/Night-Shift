@@ -7,9 +7,9 @@ public partial class GameManager {
  Dictionary<string,Transform> studio=new();
  Dictionary<string,string> finishes=new(){{"Skin","cf926c"},{"Lip","924a40"},{"Hair","372526"},{"Coat","287068"},{"Zip","9aabad"},{"Denim","283a52"},{"Boot","221e25"},{"White","fff1d2"},{"Eye","281e1b"},{"Black","122129"},{"Red","bd4233"},{"Gold","dd973d"},{"Blue","2c7d91"},{"Glass","102732"},{"Glow","63f5c2"},{"Rubber","2c3539"},{"Sleeve","204649"},{"Trim","c4c6ac"},{"Nail","edbb98"},{"Oak","a36742"},{"Crust","e2a958"},{"Bread","c87e31"},{"Green","668849"},{"Metal","58676d"}};
  void LoadStudio(){
- foreach(string library in new[]{"LandlineKit","NightWorks","Forecourt","Bypass","Travellers","Cashier"})
+ foreach(string library in new[]{"BlueHour","DeadSignal","LandlineKit","NightWorks","Forecourt","Bypass","Travellers","Cashier"})
  foreach(var r in Resources.Load<GameObject>(library).GetComponentsInChildren<MeshRenderer>())studio.Add(r.name,r.transform);
- foreach(string value in "Pearl:f3e8b7 Wax:e7cab2 Hazard:f3a738 Copper:bf8143 Pine:152c25 Moss:294735 Spruce:1f392f Gravel:68625c Sage:93a99a Stripe:e3562a Lamp:+d8ffff Rust:723422 Brow:44302c Cheek:b68065 Shirt:e6dfc9 Headlight:efbd72 NightBlue:1a2942 Leather:472d25 Tire:191a20 INOX:b3c0bd PineTip:47583c Neon:+ff3832 Lichen:718054 Stone:676464".Split(' ')){
+ foreach(string value in "Zinc:828983 Painted:345055 Strip:+fff0c1 BrickRed:ac4131 Cast:938f82 Edge:+f7b86c Lens:+d3edff CopperOx:684934 AshGrey:393e41 Pearl:f3e8b7 Wax:e7cab2 Hazard:f3a738 Copper:bf8143 Pine:152c25 Moss:294735 Spruce:1f392f Gravel:68625c Sage:93a99a Stripe:e3562a Lamp:+d8ffff Rust:723422 Brow:44302c Cheek:b68065 Shirt:e6dfc9 Headlight:efbd72 NightBlue:1a2942 Leather:472d25 Tire:191a20 INOX:b3c0bd PineTip:47583c Neon:+ff3832 Lichen:718054 Stone:676464".Split(' ')){
  var pair=value.Split(':');finishes[pair[0]]=pair[1];}
  finishes["Lip"]="914e43";
  foreach(var r in Resources.Load<GameObject>("NightAir").GetComponentsInChildren<MeshRenderer>())studio.Add(r.name,r.transform);
@@ -17,7 +17,7 @@ public partial class GameManager {
  foreach(var r in Resources.Load<GameObject>("CleaningKit").GetComponentsInChildren<MeshRenderer>())studio.Add(r.name,r.transform);
  foreach(var r in Resources.Load<GameObject>("OfficeKit").GetComponentsInChildren<MeshRenderer>())studio.Add(r.name,r.transform);
  foreach(var r in Resources.Load<GameObject>("AfterHours").GetComponentsInChildren<MeshRenderer>())studio.Add(r.name,r.transform);
- foreach(var kv in "Void:13121b Wax:ccba98 Ash:93867f Bark:392f32 Copper:a57648 Pearl:+f3e8b7 Porcelain:e2d4b8 Ember:+ff794d".Split(' ')){
+ foreach(var kv in "Soot:131018 Tendon:78443d Hide:bdb09b Oil:28282e Iris:+dee9ce Vein:66554d Film:354044 Void:13121b Wax:ccba98 Ash:93867f Bark:392f32 Copper:a57648 Pearl:+f3e8b7 Porcelain:e2d4b8 Ember:+ff794d".Split(' ')){
  var fields=kv.Split(':');finishes[fields[0]]=fields[1];}
  var freight=Resources.Load<GameObject>("FreightKit");
  foreach(var r in freight.GetComponentsInChildren<MeshRenderer>())studio.Add(r.name,r.transform);
@@ -36,9 +36,11 @@ public partial class GameManager {
  for(int i=0;i<list.Length;i++){
  var id=list[i].name.Replace("NS_","").Split('.')[0];
  var hex=id=="Coat"&&coat!=null?coat:id=="Skin"&&skin!=null?skin:id=="Hair"&&hair!=null?hair:id=="Glow"?"+4aefae":finishes.GetValueOrDefault(id,"58676d");
- list[i]=ModelFinish(id,hex,t.GetComponent<MeshFilter>().sharedMesh.HasVertexAttribute(UnityEngine.Rendering.VertexAttribute.TexCoord0));
+ if(id=="Lamp"&&key=="Compressor")list[i]=CircuitFace("c7ecff",1,2.4f);
+ else if(id=="Strip"&&(key=="CanopyLamp"||key=="LampHead"))list[i]=CircuitFace("ffdfaa",4,2.2f);
+ else list[i]=ModelFinish(id,hex,t.GetComponent<MeshFilter>().sharedMesh.HasVertexAttribute(UnityEngine.Rendering.VertexAttribute.TexCoord0));
  }
- if(key is "ParcelStack" or "CrateStack" or "TeaShelf" or "NoticeRail" or "ClockSteel" or "BreakLamp" or "HandTruck" or "SwitchBank" or "FuseTools")
+ if(key is "ShelfBeam" or "ShelfHood" or "Shoulder" or "Reflector" or "RelayMast" or "RelayBeacon" or "Drain" or "CanopyLamp" or "LampHead" or "ParcelStack" or "CrateStack" or "TeaShelf" or "NoticeRail" or "ClockSteel" or "BreakLamp" or "HandTruck" or "SwitchBank" or "FuseTools")
  r.shadowCastingMode=UnityEngine.Rendering.ShadowCastingMode.Off;
  r.sharedMaterials=list;return t;
  }
@@ -101,7 +103,7 @@ public partial class GameManager {
  float x=-8.8f+2.5f*j;
  if(Mathf.Abs(x)<1.6f)continue;
  Block("Лента витрины",new(x,1.08f,-.076f),new(2.49f,.11f,.018f),"b7422f");
- Label("24 / 7    MARKET",new(x,1.08f,-.09f),.093f,"fff5df");
+ Label("М7     /     24 ЧАСА",new(x,1.08f,-.09f),.093f,"fff5df");
  }
  for(int s=-1;s<=1;s+=2){
  var board=Group("Реклама",new(s*9.85f,1.81f,9.5f));board.localEulerAngles=new(0,90*s,0);
@@ -112,7 +114,7 @@ public partial class GameManager {
  }
  for(int j=0;j<9;j++){
  var p=shelves[10+j];Block("Световая панель",p+new Vector3(0,2.04f,-.32f),new(.99f,.29f,.42f),"225767");
- Label((11+j)+(j<6?"   FRESH":"   ICE"),p+new Vector3(0,2.045f,-.55f),.158f,"e6fff6");
+ Label((11+j)+(j<6?"   ХОЛОД":"   ЛЁД"),p+new Vector3(0,2.045f,-.55f),.129f,"e6fff6");
  var hinge=coolerDoor[j]=Group("Петля",p+new Vector3(-.47f,1.12f,-.565f));
  Block("Стеклянная дверца",new(.47f,0,0),new(.94f,1.54f,.018f),"8acde126",false,hinge);
  Block("Ручка",new(.852f,-.01f,-.04f),new(.032f,.55f,.054f),"25333e",false,hinge);
